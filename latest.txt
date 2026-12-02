@@ -1,3 +1,6 @@
-1.0.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.0.0.zip
-First version able to update itself. Nothing to update yet - this is the starting point.
+1.1.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.1.0.zip
+Fixed WhatsApp crashing right after scanning the QR code, and Disconnect now properly logs out on WhatsApp's own side too (not just here).
+GymSync should run smoother the longer it stays open, and use less memory on older computers.
+The Fingerprints screen can now be searched by Member ID, and "Today's Bills" always shows everything - no leftover filter can hide anything there any more.
+New: a membership's own details (plan, dates, price, discount) can now be corrected by hand, with a permanent record of who changed what and when, under Memberships > Membership edits.
