@@ -1,6 +1,6 @@
-1.1.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.1.0.zip
-Fixed WhatsApp crashing right after scanning the QR code, and Disconnect now properly logs out on WhatsApp's own side too (not just here).
-GymSync should run smoother the longer it stays open, and use less memory on older computers.
-The Fingerprints screen can now be searched by Member ID, and "Today's Bills" always shows everything - no leftover filter can hide anything there any more.
-New: a membership's own details (plan, dates, price, discount) can now be corrected by hand, with a permanent record of who changed what and when, under Memberships > Membership edits.
+1.2.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.2.0.zip
+A member's payment history now has a "Delete" button beside "Cancel a payment..." - it removes a payment completely, with no trace kept (unlike Cancel, which keeps it listed with a line through it). Asks to confirm first; cannot be undone.
+If that was the only payment on its membership, the membership is removed too, and a permanent note is kept under Memberships > Membership edits saying it was deleted and when.
+Searching in Members now correctly shows real photos again when a search narrows the list down, even when the full unfiltered list is too big to show everyone's photo at once.
+GymSync uses noticeably less memory while open, especially on this computer - the part that remembers member photos, and the Members/Memberships screens, no longer redo far more work than they need to on every single save.
