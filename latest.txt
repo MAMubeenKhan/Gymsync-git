@@ -1,6 +1,4 @@
-1.2.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.2.0.zip
-A member's payment history now has a "Delete" button beside "Cancel a payment..." - it removes a payment completely, with no trace kept (unlike Cancel, which keeps it listed with a line through it). Asks to confirm first; cannot be undone.
-If that was the only payment on its membership, the membership is removed too, and a permanent note is kept under Memberships > Membership edits saying it was deleted and when.
-Searching in Members now correctly shows real photos again when a search narrows the list down, even when the full unfiltered list is too big to show everyone's photo at once.
-GymSync uses noticeably less memory while open, especially on this computer - the part that remembers member photos, and the Members/Memberships screens, no longer redo far more work than they need to on every single save.
+1.3.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.3.0.zip
+Fixed a confusing WhatsApp screen: it could say "the link has dropped" and "Linked and able to send" at the same time, because the second line was not checking whether that was still true before showing it. It now only shows that line while it is actually accurate.
+Note: if WhatsApp still disconnects on its own sometimes, that is happening inside WhatsApp's own app, not GymSync - there is no newer version of the free sending program to install yet that addresses it. Pressing "Reconnect WhatsApp" is the right response each time.
