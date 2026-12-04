@@ -1,4 +1,3 @@
-1.4.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.4.0.zip
-New: if WhatsApp's link drops on its own, GymSync now tries to reconnect by itself in the background (waiting longer between each try if it keeps failing) - "Reconnect WhatsApp" still works exactly as before whenever you want to press it yourself.
-New: on Messaging > Messaging History, select any message(s) still "waiting to send" and either stop them from sending or delete them completely - useful if a message was queued by mistake and should not go out after all.
+1.5.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.5.0.zip
+New: on Fingerprints > Register a member, putting someone on the door reader now also tells the reader itself to start waiting for a finger - so the member can just press their finger (it asks three times) with nobody needing to touch the reader's own menu. A new screen shows and turns green the moment it's done. On older reader software this is not supported yet, GymSync falls back to the old "go to the reader's menu yourself" instructions exactly as before.
