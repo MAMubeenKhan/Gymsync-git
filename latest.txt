@@ -1,3 +1,3 @@
-1.14.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.14.0.zip
-Fix: on a member's "Sell and take payments" screen, the "Cancel a payment..." button text was cut off at the window's edge. It now fits properly and reads in full.
+1.15.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.15.0.zip
+New: a member's Payment history now shows the actual payment app's logo (Cash, PhonePe, Google Pay, Paytm, Amazon Pay, Card, Bank transfer) next to the Method column, with its real name in text too - not just the plain word "cash" or "upi" as before.
