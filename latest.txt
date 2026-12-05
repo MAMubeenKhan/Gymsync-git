@@ -1,3 +1,3 @@
-1.5.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.5.0.zip
-New: on Fingerprints > Register a member, putting someone on the door reader now also tells the reader itself to start waiting for a finger - so the member can just press their finger (it asks three times) with nobody needing to touch the reader's own menu. A new screen shows and turns green the moment it's done. On older reader software this is not supported yet, GymSync falls back to the old "go to the reader's menu yourself" instructions exactly as before.
+1.6.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.6.0.zip
+Fix: a handful of staff who also happened to share their door-reader number with an old leftover "member" record could get stopped at the door by the membership-expiry check meant only for paying members - staff are now never touched by that check at all, and anyone affected this way is let back in automatically.
