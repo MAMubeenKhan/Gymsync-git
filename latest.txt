@@ -1,3 +1,3 @@
-1.10.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.10.0.zip
-Fix: on WhatsApp > Messages sent, the "Stop these sending" and "Delete these messages" buttons were overlapping the date/search filters at the top of the screen, making them hard to use. They now sit on their own row below the filters.
+1.11.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.11.0.zip
+Fix: an internal correctness fix found while testing - no visible change for normal day-to-day use.
