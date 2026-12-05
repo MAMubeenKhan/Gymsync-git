@@ -1,3 +1,3 @@
-1.12.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.12.0.zip
-New: the bar at the very bottom of the screen now shows when WhatsApp has dropped and is trying to reconnect by itself - "WhatsApp is currently disconnected - retrying in X minutes" - and tells you plainly once it has given up and needs "Reconnect WhatsApp" pressed by hand. Internal fix alongside it: test runs on the developer's own laptop can no longer accidentally disturb the real WhatsApp connection - no effect on the real install.
+1.13.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.13.0.zip
+Fix: on slower computers, the whole GymSync window could freeze for a few seconds and show "Not Responding" after adding/editing a member, taking a payment, or similar - this was GymSync doing its usual screen-refresh work in a way that blocked the window instead of running quietly in the background. Fixed so the window stays responsive while it works.
