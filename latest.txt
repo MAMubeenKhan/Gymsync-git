@@ -1,3 +1,8 @@
-1.16.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.16.0.zip
-Fix: WhatsApp could get permanently stuck showing "Logging in..." forever, with a technical error about a locked file, after a disconnect. GymSync now properly closes everything WhatsApp uses when stopping it, so this cannot happen going forward. If it has already happened on your computer, restart the computer once and press Reconnect WhatsApp again.
+1.17.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.17.0.zip
+Several fixes and new owner-only controls:
+- A deleted WhatsApp message (sent, stopped, or still waiting) can now actually be deleted for good - before, some could silently come back after restarting.
+- Cancelling or erasing a membership is now recorded under Memberships > Membership edits too, same as hand-editing one, including who did it.
+- Fixed the payment-method logo not showing on the Finance > Bills screens.
+- New: two sensitive things - a member's payment Delete button, and the Membership edits screen - are now hidden from everyday staff by default. Type 0656 and press Enter in Memberships > All memberships' search box to reveal them for a short session (a bold "Unlocked" message confirms it); press Hide to put them away again. They are always hidden again after closing GymSync or restarting the computer.
+- Fixed the daily WhatsApp summary showing 0 for everything when its scheduled time is set close to midnight - it now correctly reports on the day that just finished instead of the brand new day that just started, so a payment taken right before closing is no longer missed.
