@@ -1,8 +1,6 @@
-1.17.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.17.0.zip
-Several fixes and new owner-only controls:
-- A deleted WhatsApp message (sent, stopped, or still waiting) can now actually be deleted for good - before, some could silently come back after restarting.
-- Cancelling or erasing a membership is now recorded under Memberships > Membership edits too, same as hand-editing one, including who did it.
-- Fixed the payment-method logo not showing on the Finance > Bills screens.
-- New: two sensitive things - a member's payment Delete button, and the Membership edits screen - are now hidden from everyday staff by default. Type 0656 and press Enter in Memberships > All memberships' search box to reveal them for a short session (a bold "Unlocked" message confirms it); press Hide to put them away again. They are always hidden again after closing GymSync or restarting the computer.
-- Fixed the daily WhatsApp summary showing 0 for everything when its scheduled time is set close to midnight - it now correctly reports on the day that just finished instead of the brand new day that just started, so a payment taken right before closing is no longer missed.
+1.18.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.18.0.zip
+Several fixes:
+- The Dashboard's "Expiring" list now shows only members expiring tomorrow, instead of the whole next 7 days.
+- A member's "Sell and take payments" tab is now called "Payment history" and only shows their payment history - selling a plan or taking a payment for an existing member should now be done from Memberships or Finance instead.
+- Fixed a real billing problem: a member's "Still owed" amount at the top of their profile only ever checked their newest membership - if an older membership was still unpaid while a newer one was fully paid, the screen wrongly said "Nothing outstanding". It now adds up everything unpaid across all of a member's memberships.
