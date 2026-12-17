@@ -1,6 +1,11 @@
-1.18.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.18.0.zip
-Several fixes:
-- The Dashboard's "Expiring" list now shows only members expiring tomorrow, instead of the whole next 7 days.
-- A member's "Sell and take payments" tab is now called "Payment history" and only shows their payment history - selling a plan or taking a payment for an existing member should now be done from Memberships or Finance instead.
-- Fixed a real billing problem: a member's "Still owed" amount at the top of their profile only ever checked their newest membership - if an older membership was still unpaid while a newer one was fully paid, the screen wrongly said "Nothing outstanding". It now adds up everything unpaid across all of a member's memberships.
+1.19.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.19.0.zip
+Several fixes and improvements:
+- An "Add membership..." button now sits beside "Edit member..." on a member's profile, so a new plan can be sold from there directly.
+- Member and staff photo loading has been rebuilt to only load photos for the rows currently visible on screen - this removes the old limits on how many rows could show photos at once (even the full list of every member/membership can now show real photos, not just placeholders).
+- Daily backups now automatically keep only the 3 most recent of each kind, instead of building up forever.
+- Fixed a rare case where, if the door reader itself was ever swapped for a different one, the attendance history check could use the old reader's info and miss some recent entries.
+- Fixed a WhatsApp messaging bug: two different members sharing one phone number could overwrite each other's record, and removing one of them sometimes failed to actually stop their messages.
+- Fixed an accounting issue where typing an expense category name in a different case (e.g. "rent" vs "Rent") created a duplicate category instead of using the existing one.
+- Fixed a Fingerprints screen issue where staff could type a new fingerprint number into an existing member's profile and it would be silently ignored with no feedback - that box is now locked and points to the right screen instead.
+- Fixed a bug where staff photos could occasionally go blank on screen after switching the app's light/dark theme, until the screen was fully reopened.
