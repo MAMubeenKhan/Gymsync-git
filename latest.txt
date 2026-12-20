@@ -1,8 +1,6 @@
-1.20.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.20.0.zip
+1.21.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.21.0.zip
 Several fixes found through thorough testing this round:
-- Fixed a bug where a brand-new member could accidentally be given a fingerprint number that already belonged to a staff member (both through the Add Member screen and through a bulk spreadsheet import) - now blocked with a clear message instead of silently causing a door-access mix-up later.
-- Fixed WhatsApp sending so that if it ever gets stuck/frozen, pressing "Reconnect WhatsApp" (or the app's own automatic retry) now actually restarts it properly - before, a stuck connection could sometimes not be fixed by pressing Reconnect at all.
-- Fixed the "Delete this payment" confirmation message on a member's Payment history so it correctly says whether deleting it will also remove the membership, instead of sometimes getting that prediction backwards.
-- Fixed the "Edit membership" screen so it can no longer save a discount bigger than the price - this was silently making totals on the Memberships and Reports screens go negative.
-- Fixed a search-results ordering issue on several screens (Members, Staff, the fingerprint registration screen, the Pending Balance list) where two closely-matching results could occasionally swap places on screen for no reason.
+- Fixed daily backups so the secondary copy (a pen drive, or a Google Drive-synced folder) correctly keeps only the 3 most recent of each kind too, matching the local copy - before, that secondary copy kept every single day's backup forever and could quietly fill up the storage it was saved to.
+- Fixed the smaller "no photos" daily backup file so it is now also saved to that secondary location - before, only the full photo version was being saved there.
+- Reduced how often a rare, usually harmless "database is locked" message appears in the background activity log.
