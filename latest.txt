@@ -1,6 +1,5 @@
-1.22.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.22.0.zip
-Fixes to the door reader's fingerprint-number matching, found and fixed after a client-reported issue:
-- A member who just renewed is now let back in at the door within about 15 seconds, instead of sometimes waiting up to a minute or more.
-- Fixed a group of leftover, never-used duplicate records from the old data import that were permanently stuck and quietly blocking some members' door reader numbers from being corrected to match their Member ID.
-- Fixed the knock-on effect of the above: a whole chain of members whose door reader number didn't match their Member ID can now all be corrected automatically, one at a time, instead of staying stuck indefinitely.
+1.23.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.23.0.zip
+Two changes this round:
+- Updates now install themselves automatically the moment one is found - no more clicking an "Update available" button or confirming a popup. GymSync still shows a small notice while it updates itself, then reopens on its own, same as before.
+- Fixed a real cause of members being stuck "stopped" at the door reader even after paying: for a small number of members, the door reader's own record of them had gone missing entirely (unrelated to GymSync), so re-enabling them kept failing no matter how often it was tried. GymSync now notices this and recreates their record automatically - if their actual fingerprint was lost along with it, they will show up on the "Register a member" screen as waiting for a finger, and just need to scan it again once.
