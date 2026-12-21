@@ -1,6 +1,6 @@
-1.21.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.21.0.zip
-Several fixes found through thorough testing this round:
-- Fixed daily backups so the secondary copy (a pen drive, or a Google Drive-synced folder) correctly keeps only the 3 most recent of each kind too, matching the local copy - before, that secondary copy kept every single day's backup forever and could quietly fill up the storage it was saved to.
-- Fixed the smaller "no photos" daily backup file so it is now also saved to that secondary location - before, only the full photo version was being saved there.
-- Reduced how often a rare, usually harmless "database is locked" message appears in the background activity log.
+1.22.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.22.0.zip
+Fixes to the door reader's fingerprint-number matching, found and fixed after a client-reported issue:
+- A member who just renewed is now let back in at the door within about 15 seconds, instead of sometimes waiting up to a minute or more.
+- Fixed a group of leftover, never-used duplicate records from the old data import that were permanently stuck and quietly blocking some members' door reader numbers from being corrected to match their Member ID.
+- Fixed the knock-on effect of the above: a whole chain of members whose door reader number didn't match their Member ID can now all be corrected automatically, one at a time, instead of staying stuck indefinitely.
