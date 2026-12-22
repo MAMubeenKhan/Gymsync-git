@@ -1,5 +1,3 @@
-1.25.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.25.0.zip
-Two changes this round:
-- The owner's daily WhatsApp summary (and the payment/expiry reminders) is now always sent before a backlog of regular queued messages, not after - so it can never get stuck waiting behind a long batch of other messages once WhatsApp is ready to send.
-- A reader-number fix that cannot proceed because another record may still have a working fingerprint on the needed number now explains why in the activity log, instead of silently doing nothing with no trace.
+1.26.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.26.0.zip
+GymSync now checks for updates every 5 minutes while it is open, not just once when it is first opened - so a new update is picked up the same day it is released, even on a computer left running all day, instead of waiting for the next time it happens to be closed and reopened. Installing itself still briefly closes and reopens GymSync automatically, same as before - nothing to click either way.
