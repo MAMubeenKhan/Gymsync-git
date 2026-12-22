@@ -1,7 +1,5 @@
-1.24.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.24.0.zip
-Several changes this round:
-- Fixing a mismatched door reader number no longer waits one at a time every 5 minutes - the whole backlog is now corrected in one go, including cases where several people's numbers were blocking each other in a chain.
-- Added a short, separate "active member alerts" file alongside the usual diagnostic report, specifically for the case of a genuinely active member being refused at the door for a reason other than GymSync disabling them - lets this be investigated remotely without being on-site.
-- A permanently-stuck reader-number case (another record still holding a working fingerprint on the needed number) now leaves a clear note explaining why, instead of silently doing nothing forever.
-- Fixed the "WhatsApp stuck - restart this computer" notice so it displays fully and correctly on the normal (non-maximised) window size, not just when maximised.
+1.25.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.25.0.zip
+Two changes this round:
+- The owner's daily WhatsApp summary (and the payment/expiry reminders) is now always sent before a backlog of regular queued messages, not after - so it can never get stuck waiting behind a long batch of other messages once WhatsApp is ready to send.
+- A reader-number fix that cannot proceed because another record may still have a working fingerprint on the needed number now explains why in the activity log, instead of silently doing nothing with no trace.
