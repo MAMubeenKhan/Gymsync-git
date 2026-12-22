@@ -1,5 +1,7 @@
-1.23.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.23.0.zip
-Two changes this round:
-- Updates now install themselves automatically the moment one is found - no more clicking an "Update available" button or confirming a popup. GymSync still shows a small notice while it updates itself, then reopens on its own, same as before.
-- Fixed a real cause of members being stuck "stopped" at the door reader even after paying: for a small number of members, the door reader's own record of them had gone missing entirely (unrelated to GymSync), so re-enabling them kept failing no matter how often it was tried. GymSync now notices this and recreates their record automatically - if their actual fingerprint was lost along with it, they will show up on the "Register a member" screen as waiting for a finger, and just need to scan it again once.
+1.24.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.24.0.zip
+Several changes this round:
+- Fixing a mismatched door reader number no longer waits one at a time every 5 minutes - the whole backlog is now corrected in one go, including cases where several people's numbers were blocking each other in a chain.
+- Added a short, separate "active member alerts" file alongside the usual diagnostic report, specifically for the case of a genuinely active member being refused at the door for a reason other than GymSync disabling them - lets this be investigated remotely without being on-site.
+- A permanently-stuck reader-number case (another record still holding a working fingerprint on the needed number) now leaves a clear note explaining why, instead of silently doing nothing forever.
+- Fixed the "WhatsApp stuck - restart this computer" notice so it displays fully and correctly on the normal (non-maximised) window size, not just when maximised.
