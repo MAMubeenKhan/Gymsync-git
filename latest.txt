@@ -1,3 +1,3 @@
-1.26.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.26.0.zip
-GymSync now checks for updates every 5 minutes while it is open, not just once when it is first opened - so a new update is picked up the same day it is released, even on a computer left running all day, instead of waiting for the next time it happens to be closed and reopened. Installing itself still briefly closes and reopens GymSync automatically, same as before - nothing to click either way.
+1.27.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.27.0.zip
+The automatic reader-number fixer now leaves a one-line summary of what it actually did each time it runs (how many checked, fixed, blocked, or skipped), and a Member ID that is not a plain number is now explained in the activity log instead of being silently skipped with no trace - both so a mismatch count that isn't shrinking can actually be explained from the log, instead of guessed at.
