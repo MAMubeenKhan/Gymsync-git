@@ -1,3 +1,3 @@
-1.27.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.27.0.zip
-The automatic reader-number fixer now leaves a one-line summary of what it actually did each time it runs (how many checked, fixed, blocked, or skipped), and a Member ID that is not a plain number is now explained in the activity log instead of being silently skipped with no trace - both so a mismatch count that isn't shrinking can actually be explained from the log, instead of guessed at.
+1.28.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.28.0.zip
+Fixed a bug from yesterday's update: the reader-number fixer's new activity details were being saved correctly, but to a place the on-screen problem report never actually reads from - so the summary line and the "bad Member ID" explanation never showed up even though they were working behind the scenes. They now appear correctly in the report.
