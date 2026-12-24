@@ -1,3 +1,3 @@
-1.32.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.32.0.zip
-Cleans up the duplicate "ghost" records explained in the last update - for each real member who was split into two records (their own profile, and a separate nameless one holding their actual fingerprint), this safely combines them back into one, keeping all real history intact. Anything that doesn't look like a clear, safe match is left alone and reported instead of guessed.
+1.33.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.33.0.zip
+A small, no-rush follow-up to the duplicate-record cleanup: a tool to look at extra detail on the handful of pairs that were left alone because they didn't clearly look like the same person. Nothing else changed.
