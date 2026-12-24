@@ -1,6 +1,3 @@
-1.29.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.29.0.zip
-Three fixes:
-- Fixed a real bug that has silently stopped the daily WhatsApp summary and the payment/expiry reminders from going out every single day since 17-12-2026 (a database update was crashing before it could finish). This did NOT affect payment or membership-sold confirmations, which kept working the whole time.
-- Fixed the reader-number fixer so a fingerprint copy that actually worked can no longer be wrongly reported as failed - this may resolve several reader-number mismatches automatically, with nobody needing to scan their finger again.
-- The reader-number fixer can now also recover someone whose OWN reader number has no fingerprint on it at all: it moves them to their correct number and gets the reader ready for them to scan, instead of leaving them stuck (and blocking anyone else who needed that same number).
+1.30.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.30.0.zip
+Urgent correction to yesterday's reader-number fixer update: it was automatically moving a member to their correct reader number even when they had no fingerprint left to carry over - meaning the reader would sit waiting for a finger with nobody necessarily there to provide one. This is never done automatically now. A member with no fingerprint on their current number is only ever reported, for staff to act on with that member actually present - nothing is changed on the reader by itself.
