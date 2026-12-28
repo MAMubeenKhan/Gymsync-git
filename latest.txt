@@ -1,8 +1,6 @@
-1.34.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.34.0.zip
-Fixes for the door reader:
-- GymSync no longer keeps retrying members who are not on the reader. That was slowing the reader and the computer down.
-- The automatic reader-number fixer is switched off. It was not working, and it was adding duplicate members to the list.
-- Those empty duplicate members are removed once, after a backup is saved.
-- The problem report now names any paid-up member who is missing from the reader, so they can be registered again.
-- GymSync now records the time and names if people or fingerprints ever disappear from the reader, and lists who needs to scan again.
+1.35.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.35.0.zip
+GymSync should feel much faster:
+- Saving no longer has to wait for the automatic backup to finish. This was causing the "Not Responding" freezes.
+- The automatic backup is much quicker, because it no longer re-reads every member photo each time.
+- Door scans no longer rebuild the whole Members list, and the Members page fills in much faster.
