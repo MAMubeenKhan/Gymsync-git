@@ -1,6 +1,5 @@
-1.35.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.35.0.zip
-GymSync should feel much faster:
-- Saving no longer has to wait for the automatic backup to finish. This was causing the "Not Responding" freezes.
-- The automatic backup is much quicker, because it no longer re-reads every member photo each time.
-- Door scans no longer rebuild the whole Members list, and the Members page fills in much faster.
+1.36.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.36.0.zip
+Small improvements:
+- Clears a large number of repeated entries from GymSync's own activity log, once, in the background. This makes the automatic backup much quicker.
+- Each computer now sends its own problem report, so one can no longer replace another's.
