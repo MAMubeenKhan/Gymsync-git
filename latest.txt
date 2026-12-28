@@ -1,3 +1,8 @@
-1.33.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.33.0.zip
-A small, no-rush follow-up to the duplicate-record cleanup: a tool to look at extra detail on the handful of pairs that were left alone because they didn't clearly look like the same person. Nothing else changed.
+1.34.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.34.0.zip
+Fixes for the door reader:
+- GymSync no longer keeps retrying members who are not on the reader. That was slowing the reader and the computer down.
+- The automatic reader-number fixer is switched off. It was not working, and it was adding duplicate members to the list.
+- Those empty duplicate members are removed once, after a backup is saved.
+- The problem report now names any paid-up member who is missing from the reader, so they can be registered again.
+- GymSync now records the time and names if people or fingerprints ever disappear from the reader, and lists who needs to scan again.
