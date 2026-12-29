@@ -1,7 +1,4 @@
-1.41.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.41.0.zip
-Door reader:
-- When a membership ends, the member's fingerprint is saved on this computer and taken off the door reader. It goes back by itself when they renew, without a new scan.
-- If this computer's date looks wrong, or very many members would be stopped at once, GymSync asks first.
-Payments:
-- Payments can now be taken on older unpaid memberships.
+1.40.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.40.0.zip
+Door reader fix:
+- Members whose membership has ended now also get a "no entry at any time" rule on the door reader. Their fingerprint stays on the reader, and the rule is removed when they renew.
