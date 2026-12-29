@@ -1,6 +1,4 @@
-1.38.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.38.0.zip
-Door reader and WhatsApp improvements:
-- Members' numbers on the door reader are moved to match their Member ID, without a new fingerprint scan where possible.
-- New members are put on the reader under their own Member ID.
-- WhatsApp messages are tried again when WhatsApp cannot find the chat.
+1.39.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.39.0.zip
+Door reader improvement:
+- Everyone with a fingerprint on the door reader is now moved to their own Member ID number, a few at a time, without a new scan.
