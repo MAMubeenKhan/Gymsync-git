@@ -1,5 +1,6 @@
-1.36.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.36.0.zip
-Small improvements:
-- Clears a large number of repeated entries from GymSync's own activity log, once, in the background. This makes the automatic backup much quicker.
-- Each computer now sends its own problem report, so one can no longer replace another's.
+1.37.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.37.0.zip
+WhatsApp improvements:
+- If WhatsApp stops sending, GymSync now restarts it by itself, without a new QR code.
+- Messages waiting at that moment are kept and sent afterwards.
+- Messages that failed this way in the last few days are sent again automatically.
