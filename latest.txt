@@ -1,6 +1,6 @@
-1.37.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.37.0.zip
-WhatsApp improvements:
-- If WhatsApp stops sending, GymSync now restarts it by itself, without a new QR code.
-- Messages waiting at that moment are kept and sent afterwards.
-- Messages that failed this way in the last few days are sent again automatically.
+1.38.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.38.0.zip
+Door reader and WhatsApp improvements:
+- Members' numbers on the door reader are moved to match their Member ID, without a new fingerprint scan where possible.
+- New members are put on the reader under their own Member ID.
+- WhatsApp messages are tried again when WhatsApp cannot find the chat.
