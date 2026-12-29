@@ -1,4 +1,4 @@
-1.40.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.40.0.zip
-Door reader fix:
-- Members whose membership has ended now also get a "no entry at any time" rule on the door reader. Their fingerprint stays on the reader, and the rule is removed when they renew.
+1.42.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.42.0.zip
+Door reader:
+- Members with no fingerprint on the door reader are now given their Member ID as their reader number too. They still need to scan a finger in once.
