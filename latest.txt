@@ -1,5 +1,5 @@
-1.44.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.44.0.zip
-Door reader:
-- Only the gym's own computer can control the door reader now. GymSync on any other computer leaves it alone.
-- A saved fingerprint is never put back on a number that now belongs to somebody else.
+1.45.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.45.0.zip
+WhatsApp:
+- GymSync no longer restarts WhatsApp in the middle of sending reminders, so everyone gets theirs.
+- People who already had their reminder are skipped at once.
