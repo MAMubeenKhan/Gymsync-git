@@ -1,4 +1,4 @@
-1.42.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.42.0.zip
+1.43.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.43.0.zip
 Door reader:
-- Members with no fingerprint on the door reader are now given their Member ID as their reader number too. They still need to scan a finger in once.
+- If a member's fingerprint was recorded under an old empty copy of them, it now belongs to their own record, under their Member ID. No new scan is needed.
