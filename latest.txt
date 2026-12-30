@@ -1,4 +1,5 @@
-1.43.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.43.0.zip
+1.44.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.44.0.zip
 Door reader:
-- If a member's fingerprint was recorded under an old empty copy of them, it now belongs to their own record, under their Member ID. No new scan is needed.
+- Only the gym's own computer can control the door reader now. GymSync on any other computer leaves it alone.
+- A saved fingerprint is never put back on a number that now belongs to somebody else.
