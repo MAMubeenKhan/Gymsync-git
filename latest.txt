@@ -1,5 +1,13 @@
-1.45.0
-https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.45.0.zip
+1.46.0
+https://raw.githubusercontent.com/MAMubeenKhan/Gymsync-git/main/GymSync-update-1.46.0.zip
+Memberships:
+- A month is now a full calendar month. Paid on the 23rd, the last day is the 22nd.
+- Members who were short of a day get it back by themselves.
+Payments and backups:
+- A clear message when something could not be saved.
+- Getting data back from the WhatsApp backup keeps the photos.
+- Every backup has everyone's fingerprint.
 WhatsApp:
-- GymSync no longer restarts WhatsApp in the middle of sending reminders, so everyone gets theirs.
-- People who already had their reminder are skipped at once.
+- One wrong number no longer stops the other messages. Pause sending stays paused.
+- The daily summary shows the right money owed.
+signature: mFRZ9Ft8Iu0kMurlR2fIxC2KsIYy7rAV6/PxUBTpW6GWsfC8LC5oLBE/w7a/XSnvxXJKpkpAQUC9fOr4NddNLBgvSAFwzT7IZwWNghog70ezPycxaHSFNIWDF/v+RbLMudMQPWTJvug9cK5Vyw6eWAsNfYf9kMjvgMck2bwW7krmjA4wqZEsyg7kvj64Ez3PMaLwwCMNRY5WDZEJuihtGBT163p00JW1FuRA1CdRSBiGYFP1T4xrhHsWgWY1xwwcZ+9BdT8QYXbROfBuaBLoijvnfGV62dstd10LZ0H2j+ePvjfnEegLbPCQKDGOHC3++RJ3ozCvS3fgaEjsVr9fSw==
